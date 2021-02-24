@@ -1,4 +1,4 @@
-Jmeter-Record Script Instructions
+## Jmeter-Record Script Instructions
 ### Website
 1.In JMeter UI opened in above steps, right click Test Plan, then Add → Threads(Users) → Thread Group
 2.Right click Thread Group just added, then Add → Logic Controller → Recording Controller
